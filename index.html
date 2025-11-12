@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="description" content="Taller3-- html,js">
+		<meta name="keywords" content="HTML, JavaScript"> 
+		<meta name="author" content="Steven Barzola">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Taller 3 - Barzola Steven</title>
+		<!-- <link rel="stylesheet" href="RUTA"> -->
+	</head>
+	<body>
+		<!-- contenido prinicpal -->
+		<main>
+			<h1>Taller 3</h1>
+			<section>
+				<h2>Calculadora interactiva</h2>
+				<fieldset>
+					<legend>Calculadora Casio</legend>
+					<form id="frmCalculadora">
+						<label for="nmb1">Numero 1: </label>
+						<input type="number" id="nmb1" name="nmb1" placeholder="Ingrese el primer valor" required>
+						<br><br>
+						<label for="nmb2">Numero 2: </label>
+						<input type="number" id="nmb2" name="nmb2" placeholder="Ingrese el segundo valor" required>
+						<br><br>
+						<input type="button" id="btnSumar" name="btnSumar" value="Sumar">
+						<input type="button" id="btnRestar" name="btnRestar" value="Restar">
+						<input type="button" id="btnMultiplicar" name="btnMultiplicar" value="Multiplicar">
+						<input type="button" id="btnDividir" name="btnDividir" value="Dividir">
+						<br><br>
+						<label for="txtResultado">Resultado: </label>
+						<input type="text" id="txtResultado" name="txtResultado" placeholder="Aqui saldra la respuesta" disabled>
+					</form>
+				</fieldset>
+			</section>
+			<section>
+				<h2>Formulario de registro con validación</h2>
+				<fieldset>
+					<legend>Formulario Google</legend>
+					<form id="frmFormulario">
+						<label for="txtNombre">Nombre: </label>
+						<input type="text" id="txtNombre" name="txtNombre" placeholder="Ingrese su nombre" minlength="3" required>
+						<br><br>
+						<label for="txtEmail">Email: </label>
+						<input type="email" id="txtEmail" name="txtEmail" placeholder="Ingrese su email" required>
+						<br><br>
+						<label for="txtContraseña">Contraseña: </label>
+						<input type="password" id="txtContraseña" name="txtContraseña" placeholder="Ingrese su contraseña" minlength="6" required>
+						<br><br>
+						<label for="dtFechaNacimiento">Fecha de nacimiento: </label>
+						<input type="date" id="dtFechaNacimiento" name="dtFechaNacimiento" required>
+						<br><br>
+						<input type="submit" id="sbmEnviar" name="dtFechaNacimiento" value="Enviar">
+						<label id="lblCheck" name="lblCheck">Validando...</label>
+					</form>
+				</fieldset>
+			</section>
+			<section>
+				<h2>Cálculo de diferencia de fecha</h2>
+				<fieldset>
+					<legend>Delta fecha</legend>
+					<form id="frmFormulario">
+						<label for="dtFecha1">Fecha 1: </label>
+						<input type="date" id="dtFecha1" name="dtFecha1" required>
+						<br><br>
+						<label for="dtFecha2">Fecha 2: </label>
+						<input type="date" id="dtFecha2" name="dtFecha2" required>
+						<br><br>
+						<input type="button" id="btnFecha" name="btnFecha" value="Calcular">
+						<br><br>
+						<label for="txtResultadoFecha">Resultado (días aprox): </label>
+						<input type="text" id="txtResultadoFecha" name="txtResultadoFecha" placeholder="Aqui saldra la respuesta" disabled>
+					</form>
+				</fieldset>
+			</section>
+		</main>
+		<!-- pie de página -->
+		<footer>
+			<p>Desarrolado por Steven Barzola</p>
+			<p>© 2025 - Taller #3</p>
+		</footer>
+		<script src="javascript.js"></script>
+	</body>
+</html>
